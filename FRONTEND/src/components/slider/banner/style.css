@@ -1,0 +1,28 @@
+.swiper-button-prev {
+  background-color: orange;
+  color: white;
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 10% !important;
+  box-shadow: 2px 4px 10px #000;
+}
+
+.swiper-button-next {
+  background-color: orange;
+  color: white;
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 10% !important;
+  box-shadow: 2px 4px 10px #000;
+}
+
+.swiper-navigation-icon {
+  width: 12px !important;
+  color: white;
+}
+
+.swiper-pagination-bullet {
+  width: 14px;
+  height: 14px;
+  background-color: orange !important;
+}
